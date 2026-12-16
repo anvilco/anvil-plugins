@@ -7,6 +7,7 @@
     "name": "Anvil"
   },
   "homepage": "https://www.useanvil.com",
+  "license": "MIT",
   "keywords": [
     "boldsign",
     "esignature",
